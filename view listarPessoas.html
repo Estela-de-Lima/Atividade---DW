@@ -1,0 +1,17 @@
+<html>
+<head>
+<body>
+    <ul>
+        {{#each pessoas}}
+        <li>"
+            <a href="/pessoas/ver{{id}}">{{nome}}</a>
+            <a href="/pessoas/{{id}}/editar">editar</a>
+
+            <form action="/pessoass/excluir/{{id}}" method="POST" style=""display:inline;">
+                <button type="submit" onlick="return confirm('Confirma exclusão?')">excluir</button>
+            </form>
+        </li>
+        {{#each}}
+    </ul>
+</body>
+</html>
